@@ -1,0 +1,114 @@
+.app-download {
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.app-download__hero {
+    background: linear-gradient(135deg, #f3f3f3 0%, #e3f2fd 100%);
+    padding: 60px 0;
+    overflow: hidden;
+}
+
+.app-download__hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.app-download__hero-text {
+    flex: 1;
+}
+
+.app-download__hero-text h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #232f3e;
+    margin-bottom: 10px;
+}
+
+.app-download__hero-text p {
+    font-size: 1.5rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.app-download__badges {
+    display: flex;
+    gap: 20px;
+}
+
+.app-download__badge {
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.app-download__hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.app-download__hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.app-download__features {
+    padding: 80px 0;
+}
+
+.app-download__features-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #232f3e;
+    margin-bottom: 60px;
+}
+
+.app-download__features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+}
+
+.app-download__feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.app-download__feature-icon {
+    font-size: 2.5rem;
+}
+
+.app-download__feature-content h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.app-download__feature-content p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+    .app-download__hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .app-download__badges {
+        justify-content: center;
+    }
+}

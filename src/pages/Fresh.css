@@ -1,0 +1,233 @@
+.fresh-page {
+    background-color: #f7f7f7;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.fresh-hero {
+    position: relative;
+    height: 450px;
+    overflow: hidden;
+}
+
+.fresh-hero__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fresh-hero__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%);
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.fresh-hero__logo {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.fresh-hero__logo span {
+    color: #4caf50;
+    font-weight: 400;
+}
+
+.fresh-hero h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.fresh-hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    max-width: 500px;
+}
+
+.fresh-hero__btn {
+    background-color: #f0c14b;
+    border: 1px solid #a88734;
+    padding: 10px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.fresh-hero__btn:hover {
+    background-color: #f4d078;
+}
+
+.fresh-content {
+    margin-top: -50px;
+    position: relative;
+    z-index: 10;
+}
+
+.fresh-delivery-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.info-icon {
+    font-size: 2rem;
+}
+
+.info-card h4 {
+    font-size: 1.1rem;
+    color: #111;
+}
+
+.info-card p {
+    font-size: 0.9rem;
+    color: #565959;
+}
+
+.fresh-categories h3,
+.fresh-trending h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.fresh-categories__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.fresh-category-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #ddd;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.fresh-category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.fresh-category-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.fresh-category-card p {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.fresh-products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.fresh-product-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+}
+
+.fresh-product-card:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fresh-product-img {
+    height: 180px;
+    background: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.fresh-product-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.fresh-product-details {
+    padding: 15px;
+}
+
+.fresh-product-details h4 {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    height: 40px;
+    overflow: hidden;
+}
+
+.fresh-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+.fresh-add-btn {
+    width: 100%;
+}
+
+.fresh-deals-banner {
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #a5d6a7;
+}
+
+.fresh-deals-banner h3 {
+    font-size: 2rem;
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.fresh-deals-banner p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #1b5e20;
+}
+
+@media (max-width: 768px) {
+    .fresh-delivery-info {
+        grid-template-columns: 1fr;
+    }
+
+    .fresh-hero {
+        height: 350px;
+    }
+
+    .fresh-hero__logo {
+        font-size: 2rem;
+    }
+}

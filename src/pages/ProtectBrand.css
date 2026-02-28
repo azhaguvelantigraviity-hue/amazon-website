@@ -1,0 +1,96 @@
+.protect-brand {
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.protect-brand__hero {
+    position: relative;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+.protect-brand__hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    filter: brightness(0.6);
+}
+
+.protect-brand__hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.protect-brand__hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.protect-brand__hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+}
+
+.amazon-button {
+    background-color: #febd69;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.amazon-button:hover {
+    background-color: #f3a847;
+}
+
+.protect-brand__info {
+    padding: 60px 0;
+}
+
+.protect-brand__section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.25rem;
+}
+
+.protect-brand__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.protect-brand__card {
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.protect-brand__card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.protect-brand__card h3 {
+    margin-bottom: 15px;
+    color: #232f3e;
+}
+
+.protect-brand__card p {
+    color: #555;
+    line-height: 1.6;
+}

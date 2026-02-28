@@ -1,0 +1,250 @@
+.minitv-page {
+    background-color: #0F1111;
+    color: white;
+    min-height: 100vh;
+    padding-bottom: 60px;
+}
+
+.minitv-hero {
+    height: 450px;
+    background: linear-gradient(to right, rgba(15, 17, 17, 1) 30%, rgba(15, 17, 17, 0.4) 100%),
+        url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.minitv-hero-content {
+    max-width: 500px;
+}
+
+.hero-tag {
+    color: #ffd814;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.minitv-hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.minitv-hero p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    color: #ccc;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.watch-now-btn {
+    background-color: white;
+    color: #0F1111;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.watch-now-btn:hover {
+    background-color: #f0f2f2;
+}
+
+.add-watchlist-btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.add-watchlist-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.minitv-main {
+    padding-top: 40px;
+}
+
+.minitv-section {
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.minitv-carousel-wrapper {
+    position: relative;
+}
+
+.minitv-carousel-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+}
+
+.minitv-carousel-container::-webkit-scrollbar {
+    display: none;
+}
+
+.minitv-card {
+    min-width: 280px;
+    max-width: 280px;
+    cursor: pointer;
+}
+
+.minitv-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    background-color: #232f3e;
+}
+
+.minitv-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.minitv-card:hover .card-overlay {
+    opacity: 1;
+}
+
+.play-icon {
+    width: 48px;
+    height: 48px;
+    color: white;
+}
+
+.card-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ffd814;
+    color: #0F1111;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 2px;
+}
+
+.show-title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #eee;
+}
+
+.minitv-scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(15, 17, 17, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 44px;
+    height: 80px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.2s;
+}
+
+.minitv-scroll-btn:hover {
+    background: rgba(35, 47, 62, 0.9);
+}
+
+.minitv-scroll-btn.left {
+    left: 0;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.minitv-scroll-btn.right {
+    right: 0;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.minitv-footer {
+    border-top: 1px solid #333;
+    padding-top: 50px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.minitv-footer p {
+    font-size: 16px;
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.explore-all-btn {
+    background-color: transparent;
+    color: #00A8E1;
+    border: 1px solid #00A8E1;
+    padding: 12px 35px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.explore-all-btn:hover {
+    background-color: rgba(0, 168, 225, 0.1);
+}
+
+@media (max-width: 768px) {
+    .minitv-hero {
+        height: 350px;
+    }
+
+    .minitv-hero h1 {
+        font-size: 32px;
+    }
+
+    .minitv-card {
+        min-width: 220px;
+    }
+}

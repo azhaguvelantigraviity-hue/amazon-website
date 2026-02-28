@@ -1,0 +1,132 @@
+.fba {
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.fba__hero {
+    position: relative;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+.fba__hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    filter: brightness(0.5);
+}
+
+.fba__hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.fba__hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.fba__hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.amazon-button {
+    background-color: #febd69;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.amazon-button:hover {
+    background-color: #f3a847;
+}
+
+.fba__info {
+    padding: 60px 0;
+}
+
+.fba__section h2,
+.fba__benefits h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+.fba__steps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.fba__step {
+    flex: 1;
+    min-width: 200px;
+    max-width: 250px;
+    text-align: center;
+}
+
+.fba__step-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.fba__step h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    height: 3em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fba__step p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+.fba__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.fba__card {
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: box-shadow 0.2s;
+}
+
+.fba__card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.fba__card h3 {
+    margin-bottom: 15px;
+    color: #232f3e;
+}
+
+.fba__card p {
+    color: #555;
+    line-height: 1.6;
+}

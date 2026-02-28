@@ -1,0 +1,292 @@
+.press-releases-page {
+    font-family: 'Amazon Ember', Arial, sans-serif;
+    background-color: #fff;
+    color: #0f1111;
+}
+
+/* Local Navbar */
+.press-nav {
+    background-color: #232f3e;
+    padding: 15px 0;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.press-nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.press-logo {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.press-logo .logo-bold {
+    font-weight: bold;
+}
+
+.press-nav-links {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.press-nav-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.press-nav-links a.active {
+    border-bottom: 2px solid #fff;
+    padding-bottom: 5px;
+}
+
+.press-nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content Area */
+.press-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.press-header {
+    margin-bottom: 30px;
+}
+
+.press-header h1 {
+    font-size: 40px;
+    font-weight: 300;
+    color: #333;
+}
+
+.press-layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Sidebar Styling */
+.press-sidebar {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.filter-group:last-child {
+    border-bottom: none;
+}
+
+.filter-group h4 {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.location-selector {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+    padding-bottom: 5px;
+}
+
+.search-box {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: #f6f6f6;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+}
+
+.radio-label,
+.checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.4;
+}
+
+.radio-label input,
+.checkbox-label input {
+    margin-right: 10px;
+    margin-top: 2px;
+}
+
+.filter-group-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.filter-options.scrollable {
+    max-height: 200px;
+    overflow-y: auto;
+    padding-right: 10px;
+    margin-top: 10px;
+}
+
+.filter-options.scrollable::-webkit-scrollbar {
+    width: 4px;
+}
+
+.filter-options.scrollable::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+}
+
+/* Grid Layout */
+.press-grid-container {
+    flex: 1;
+}
+
+.press-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.press-card {
+    background-color: #f9f9f9;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.press-card:hover {
+    border-color: #ddd;
+}
+
+.press-card h3 {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #111;
+    font-weight: 500;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-footer .read-more {
+    color: #000;
+}
+
+.card-footer .date {
+    color: #777;
+    font-weight: normal;
+}
+
+.load-more-container {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.load-more-btn {
+    background-color: transparent;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 10px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.load-more-btn:hover {
+    background-color: #f3f3f3;
+}
+
+/* Archive Link */
+.press-archive-link {
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+.press-archive-link a {
+    color: #007185;
+    text-decoration: none;
+}
+
+.press-archive-link a:hover {
+    text-decoration: underline;
+    color: #c45500;
+}
+
+/* Sub-footer reuse from AboutAmazon */
+.press-sub-footer {
+    margin-top: 60px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .press-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .press-layout {
+        flex-direction: column;
+    }
+
+    .press-sidebar {
+        width: 100%;
+    }
+
+    .press-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .press-nav-links {
+        display: none;
+    }
+}

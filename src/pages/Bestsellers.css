@@ -1,0 +1,355 @@
+.bestsellers-page {
+    background-color: white;
+    color: #111;
+    padding-bottom: 50px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.bestsellers-hero {
+    height: 350px;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.pexels.com/photos/3965548/pexels-photo-3965548.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.hero-content {
+    width: 100%;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-badge {
+    background-color: #febd69;
+    color: #111;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin: 0 0 15px 0;
+    line-height: 1.1;
+    color: #fff;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #eee;
+}
+
+.hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #febd69;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: #ccc;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stat-divider {
+    width: 1px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+.bestsellers-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.bestsellers-sidebar {
+    width: 200px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 20px;
+}
+
+.bestsellers-sidebar h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.bestsellers-sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.bestsellers-sidebar li {
+    font-size: 13px;
+    color: #111;
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.bestsellers-sidebar li:hover {
+    color: #c45500;
+    text-decoration: underline;
+}
+
+.bestsellers-sidebar li.active {
+    font-weight: 700;
+}
+
+.bestsellers-content {
+    flex-grow: 1;
+    overflow: hidden;
+}
+
+.category-section {
+    margin-bottom: 40px;
+}
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-top: 1px solid #e7e7e7;
+    padding-top: 15px;
+}
+
+.category-header h2 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #c45500;
+}
+
+.see-more-link:hover {
+    color: #c45500 !important;
+    text-decoration: underline;
+}
+
+.carousel-wrapper {
+    position: relative;
+}
+
+.carousel-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+}
+
+.carousel-container::-webkit-scrollbar {
+    display: none;
+}
+
+.bestseller-card {
+    min-width: 200px;
+    max-width: 200px;
+    background: white;
+    position: relative;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 4px;
+    transition: box-shadow 0.2s;
+}
+
+.bestseller-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.rank-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #e47911;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 2px;
+    z-index: 2;
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.product-name {
+    font-size: 13px;
+    color: #007185;
+    line-height: 1.4;
+    margin-bottom: 5px;
+    height: 36px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 5px;
+}
+
+.rating-count {
+    font-size: 12px;
+    color: #007185;
+}
+
+.product-price {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.price-symbol {
+    font-size: 12px;
+    vertical-align: top;
+    margin-right: 2px;
+}
+
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: 1px solid #d5dbdb;
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(213, 217, 217, .5);
+    z-index: 10;
+}
+
+.scroll-btn:hover {
+    background-color: #f7fafa;
+}
+
+.scroll-btn.left {
+    left: -20px;
+}
+
+.scroll-btn.right {
+    right: -20px;
+}
+
+/* Detail View Styles */
+.bestsellers-detail-view h2 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #c45500;
+    margin-bottom: 20px;
+}
+
+.bestsellers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.detail-card {
+    border: 1px solid #eee;
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    color: #007185;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+    color: #c45500;
+}
+
+.personalized-recommendations {
+    border-top: 1px solid #e7e7e7;
+    margin-top: 40px;
+    padding-top: 40px;
+    text-align: center;
+}
+
+.personalized-recommendations h3 {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.sign-in-btn {
+    background-color: #ff9900;
+    border: 1px solid #a88734;
+    padding: 8px 30px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.personalized-recommendations p {
+    font-size: 11px;
+}
+
+.personalized-recommendations a {
+    color: #007185;
+    text-decoration: none;
+}
+
+@media (max-width: 1024px) {
+    .bestsellers-sidebar {
+        display: none;
+    }
+}

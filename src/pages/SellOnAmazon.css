@@ -1,0 +1,576 @@
+.sell-on-amazon {
+    font-family: 'Amazon Ember', Arial, sans-serif;
+    color: #0f1111;
+    background-color: #fff;
+}
+
+.btn-primary {
+    background-color: #f90;
+    color: #111;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #e58a00;
+}
+
+.mt-30 {
+    margin-top: 30px;
+}
+
+/* Hero Section */
+.sell-hero {
+    background-color: #f7f3ed;
+    padding: 40px 0;
+    overflow: hidden;
+}
+
+.sell-hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sell-hero-content {
+    flex: 1;
+    max-width: 500px;
+}
+
+.sell-hero-content h1 {
+    font-size: 42px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.sell-hero-content p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.sell-hero-image {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.sell-hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+.tooltip {
+    position: absolute;
+    background: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 2;
+}
+
+.check-icon {
+    color: #f90;
+    font-size: 16px;
+}
+
+.tooltip-top {
+    top: 20px;
+    left: 20px;
+}
+
+.tooltip-middle {
+    top: 50%;
+    right: -20px;
+    transform: translateY(-50%);
+}
+
+.tooltip-bottom {
+    bottom: 20px;
+    left: 50px;
+}
+
+/* Incentives Section */
+.sell-incentives {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.incentive-badge {
+    background-color: #fcbf29;
+    color: #111;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.sell-incentives h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.incentives-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.incentive-card {
+    background: #fcfcfc;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 30px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.incentive-card h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+.incentive-card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.4;
+}
+
+.incentive-card.highlight-border {
+    border: 2px solid #ccc;
+    /* Thicker border as per design */
+}
+
+.know-more-link {
+    color: #007185;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 500;
+}
+
+.know-more-link:hover {
+    color: #c45500;
+    text-decoration: underline;
+}
+
+/* Referral Section */
+.sell-referral {
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    background: #fbfbfb;
+    border-radius: 16px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.referral-content {
+    flex: 1;
+}
+
+.referral-text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.referral-link {
+    color: #007185;
+    text-decoration: none;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.referral-link:hover {
+    text-decoration: underline;
+}
+
+.bazaar-tag {
+    background-color: #ff5050;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.referral-image {
+    flex: 0 0 300px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.referral-image img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    clip-path: circle(50% at 50% 50%);
+}
+
+.zero-percent-badge {
+    position: absolute;
+    top: -20px;
+    background: linear-gradient(135deg, white, #f1f1f1);
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 1px solid #eee;
+}
+
+.zero-text {
+    font-size: 40px;
+    font-weight: 200;
+    color: #ccc;
+    line-height: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.percent {
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.referral-banner-text {
+    background: #f90;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 4px 15px;
+    border-radius: 4px;
+    margin-top: -10px;
+    position: relative;
+    z-index: 2;
+    letter-spacing: 1px;
+}
+
+
+/* How to Sell Section */
+.how-to-sell {
+    background: white;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 1px solid #eee;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.how-to-sell h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.steps-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.step-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.step-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #fceceb;
+    /* Amazon orange-tinted background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    overflow: hidden;
+    border: 4px solid #f6f6f6;
+}
+
+.step-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.step-content h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.step-content p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Why Become a Seller */
+.why-sell {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.why-sell h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.benefits-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.benefit-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 30px 20px;
+    text-align: left;
+}
+
+.benefit-card h3 {
+    font-size: 18px;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+.benefit-card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Testimonials */
+.testimonials {
+    padding: 40px 20px 80px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.testimonials-header {
+    background-color: #f6f6f6;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 60px;
+}
+
+.testimonials-header h2 {
+    font-size: 20px;
+    margin: 0;
+    font-weight: 400;
+}
+
+.testimonial-row {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+
+.testimonial-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.testimonial-video-container {
+    flex: 0 0 250px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.video-thumb {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 6px solid #f90;
+    /* Amazon orange border */
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+}
+
+.video-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.testimonial-content {
+    flex: 1;
+}
+
+.quote-brand {
+    font-size: 12px;
+    font-weight: bold;
+    color: #555;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.quote-mark {
+    color: #008296;
+    /* Amazon link blue */
+    font-size: 60px;
+    font-family: Georgia, serif;
+    line-height: 0.6;
+    margin-bottom: 10px;
+}
+
+.quote-text {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.quote-author {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.4;
+}
+
+/* Bottom CTA */
+.bottom-cta {
+    background-color: #f7f9fa;
+    /* Very light grey/blue */
+    padding: 60px 0 0;
+    overflow: hidden;
+}
+
+.bottom-cta-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-end;
+    padding: 0 20px;
+}
+
+.cta-content {
+    flex: 1;
+    padding-bottom: 60px;
+}
+
+.cta-content h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.cta-content p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.cta-image {
+    flex: 1.5;
+    position: relative;
+}
+
+.cta-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+    .sell-hero-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .sell-incentives .incentives-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sell-referral {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .steps-container {
+        grid-template-columns: 1fr;
+    }
+
+    .why-sell .benefits-container {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-row,
+    .testimonial-row.reverse {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .bottom-cta-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-content {
+        padding-bottom: 40px;
+    }
+}

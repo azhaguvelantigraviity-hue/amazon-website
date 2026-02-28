@@ -1,0 +1,480 @@
+@import url('https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap');
+
+.instagram-page {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fafafa;
+    color: #262626;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.ig-navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #dbdbdb;
+    height: 60px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+}
+
+.ig-nav-container {
+    width: 100%;
+    max-width: 975px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.ig-logo {
+    display: flex;
+    align-items: center;
+}
+
+.ig-nav-actions {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.ig-btn {
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 7px 16px;
+    cursor: pointer;
+    border: none;
+}
+
+.ig-btn-primary {
+    background-color: #0095f6;
+    color: white;
+}
+
+.ig-btn-primary:hover {
+    background-color: #1877f2;
+}
+
+.ig-btn-link {
+    background-color: transparent;
+    color: #0095f6;
+    padding: 0;
+}
+
+.ig-btn-link:hover {
+    color: #00376b;
+}
+
+.ig-btn-secondary {
+    background-color: #efefef;
+    color: #262626;
+}
+
+.ig-btn-secondary:hover {
+    background-color: #dbdbdb;
+}
+
+/* Main Content */
+.ig-main {
+    width: 100%;
+    max-width: 935px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    flex-grow: 1;
+}
+
+/* Profile Header */
+.ig-profile-header {
+    display: flex;
+    margin-bottom: 44px;
+}
+
+.ig-profile-avatar-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin-right: 30px;
+}
+
+.ig-avatar-ring {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ig-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 4px solid #fafafa;
+    object-fit: cover;
+    background-color: #ff9900;
+    padding: 10px;
+}
+
+.ig-profile-info {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.ig-profile-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.ig-username {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.ig-more-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+}
+
+.ig-profile-stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 12px;
+    margin-top: 12px;
+}
+
+.ig-profile-stats span {
+    font-size: 16px;
+}
+
+.ig-profile-stats strong {
+    font-weight: 600;
+}
+
+.ig-profile-name {
+    font-size: 14px;
+}
+
+.ig-profile-bio {
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+/* Tabs */
+.ig-tabs {
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid #dbdbdb;
+    gap: 60px;
+}
+
+.ig-tab {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: transparent;
+    border: none;
+    border-top: 1px solid transparent;
+    padding: 18px 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #8e8e8e;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-top: -1px;
+}
+
+.ig-tab.active {
+    color: #262626;
+    border-top: 1px solid #262626;
+}
+
+/* Post Grid */
+.ig-post-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    margin-bottom: 20px;
+}
+
+.ig-post-item {
+    aspect-ratio: 1;
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.ig-post-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ig-video-icon {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.5));
+}
+
+.ig-show-more-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0 40px;
+}
+
+.ig-show-more-btn {
+    background-color: #0095f6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.ig-show-more-btn:hover {
+    background-color: #1877f2;
+}
+
+/* Related Accounts */
+.ig-related-section {
+    margin-top: 60px;
+}
+
+.ig-related-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.ig-related-header h3 {
+    font-size: 14px;
+    color: #8e8e8e;
+    font-weight: 600;
+    margin: 0;
+}
+
+.ig-related-header a {
+    font-size: 14px;
+    color: #0095f6;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.ig-related-scroll {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 16px;
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.ig-related-scroll::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+}
+
+.ig-related-card {
+    min-width: 180px;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    background-color: white;
+}
+
+.ig-card-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.ig-related-avatar-container {
+    margin-bottom: 16px;
+}
+
+.ig-avatar-ring-small {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    padding: 2px;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ig-related-avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    object-fit: contain;
+    border: 2px solid white;
+}
+
+.ig-related-card>.ig-related-avatar-container>.ig-related-avatar {
+    width: 60px;
+    height: 60px;
+    border: none;
+}
+
+.ig-related-name {
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 4px;
+    text-align: center;
+}
+
+.ig-related-handle {
+    color: #8e8e8e;
+    font-size: 14px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.ig-btn-follow {
+    width: 100%;
+    padding: 6px 0;
+    background-color: #0095f6;
+    color: white;
+}
+
+.ig-btn-follow:hover {
+    background-color: #1877f2;
+}
+
+
+.ig-scroll-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10px;
+}
+
+.ig-scroll-arrow {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+/* Footer */
+.ig-footer {
+    padding: 0 20px 52px;
+    max-width: 935px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.ig-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.ig-footer-links a {
+    color: #8e8e8e;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.ig-footer-links a:hover {
+    text-decoration: underline;
+}
+
+.ig-footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    color: #8e8e8e;
+    font-size: 12px;
+}
+
+.ig-language-select {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 735px) {
+    .ig-profile-header {
+        flex-direction: column;
+        margin-bottom: 24px;
+    }
+
+    .ig-profile-avatar-container {
+        justify-content: flex-start;
+        margin-right: 0;
+        margin-bottom: 20px;
+        margin-left: 16px;
+    }
+
+    .ig-avatar-ring {
+        width: 86px;
+        height: 86px;
+    }
+
+    .ig-profile-info {
+        padding: 0 16px;
+    }
+
+    .ig-profile-stats {
+        order: 1;
+        /* Move stats below bio in mobile */
+        border-top: 1px solid #dbdbdb;
+        padding: 12px 0;
+        justify-content: space-around;
+    }
+
+    .ig-tabs {
+        gap: 0;
+    }
+
+    .ig-tab {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .ig-post-grid {
+        gap: 2px;
+    }
+}

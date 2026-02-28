@@ -1,0 +1,651 @@
+.science-page {
+    font-family: 'Amazon Ember', Arial, sans-serif;
+    color: #000;
+    background: white;
+}
+
+.section-padding {
+    padding: 60px 20px;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.white-text {
+    color: white;
+}
+
+.read-article-link {
+    color: #007185;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.read-article-link:hover {
+    text-decoration: underline;
+}
+
+/* Local Navbar */
+.science-nav {
+    background-color: white;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 60px;
+    z-index: 100;
+}
+
+.science-nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.science-logo {
+    text-decoration: none;
+    color: #0f1111;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.science-logo .logo-bold {
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.science-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.science-nav-links a {
+    color: #333;
+    text-decoration: none;
+}
+
+.science-nav-links a:hover {
+    color: #c45500;
+}
+
+.search-icon-nav {
+    color: #007185;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.science-hero {
+    position: relative;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+.hero-text-box {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 40px;
+    color: white;
+    max-width: 600px;
+}
+
+.hero-tag {
+    background: #007185;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.hero-text-box h1 {
+    font-size: 42px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero-text-box p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.read-article-btn {
+    background: white;
+    border: none;
+    padding: 10px 20px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-bottom-bar {
+    background: #005a76;
+    color: white;
+    position: relative;
+    z-index: 2;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+.bottom-bar-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.bottom-bar-content a {
+    color: white;
+    text-decoration: none;
+}
+
+.bottom-bar-content a:hover {
+    text-decoration: underline;
+}
+
+.view-more-link {
+    margin-left: auto;
+    font-weight: bold;
+}
+
+/* Customer Obsessed Banner */
+.customer-obsessed-banner {
+    border-bottom: 1px solid #ddd;
+}
+
+.banner-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.banner-inner h2 {
+    font-size: 24px;
+}
+
+.banner-image img {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Research Areas */
+.research-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.research-card {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: #333;
+}
+
+.research-card:hover {
+    background: #f9f9f9;
+}
+
+.icon-wrapper img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.research-card h3 {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* From the blog */
+.dark-section {
+    background-color: #232f3e;
+    color: white;
+}
+
+.blog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.view-all-link {
+    color: #4ab7c2;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.blog-grid {
+    display: flex;
+    gap: 40px;
+}
+
+.blog-main-card {
+    flex: 1;
+}
+
+.blog-main-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.blog-main-card p {
+    color: #ccc;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.blog-date {
+    color: #999;
+    font-size: 12px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.dark-section .read-article-link {
+    color: #4ab7c2;
+}
+
+.blog-side-cards {
+    flex: 1.5;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.blog-card-small {
+    background: white;
+    color: black;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.blog-card-small img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.blog-card-small h4 {
+    font-size: 14px;
+    padding: 15px 15px 5px;
+    margin: 0;
+}
+
+.blog-card-small .read-article-link {
+    padding: 0 15px 15px;
+    color: #007185;
+}
+
+/* Featured News */
+.news-cards-container {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.news-card {
+    flex: 1;
+}
+
+.news-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.news-card h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.news-card p {
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.news-list {
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.news-list-item {
+    margin-bottom: 30px;
+}
+
+.news-tag {
+    color: #c45500;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.news-list-item h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.news-list-item p {
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.pagination {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.page-btn {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.page-btn.active {
+    background: #f3f3f3;
+    font-weight: bold;
+}
+
+/* Publications */
+.bg-light {
+    background-color: #f9f9f9;
+}
+
+.publications-flex {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.pub-sidebar {
+    flex: 1;
+}
+
+.view-all-btn {
+    background: transparent;
+    border: 1px solid #007185;
+    color: #007185;
+    padding: 8px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.pub-list {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.pub-item {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+}
+
+.pub-item h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #007185;
+}
+
+.pub-authors {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.pub-desc {
+    color: #333;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.pub-bottom-cards {
+    display: flex;
+    gap: 30px;
+}
+
+.pub-bottom-card {
+    flex: 1;
+}
+
+.pub-bottom-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.pub-bottom-card h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.pub-bottom-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Work with us */
+.work-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.work-header .view-all-link {
+    color: #007185;
+}
+
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.work-item {
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.work-item h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #007185;
+}
+
+.work-location {
+    display: block;
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.work-item p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Footer */
+.science-footer {
+    background-color: #232f3e;
+    color: white;
+    padding: 50px 0 20px;
+}
+
+.footer-top-links {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #3a4553;
+    padding-bottom: 40px;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-col a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-logo-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.amazon-logo-footer {
+    height: 30px;
+    filter: brightness(0) invert(1);
+}
+
+.footer-bottom-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #999;
+}
+
+.legal a {
+    color: #999;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.legal a:hover {
+    text-decoration: underline;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+}
+
+.social a {
+    color: white;
+    background: #3a4553;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.social a:hover {
+    background: #007185;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .hero-bottom-bar {
+        display: none;
+    }
+
+    .blog-grid {
+        flex-direction: column;
+    }
+
+    .news-cards-container {
+        flex-direction: column;
+    }
+
+    .publications-flex {
+        flex-direction: column;
+    }
+
+    .pub-bottom-cards {
+        flex-direction: column;
+    }
+
+    .work-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .science-nav-links {
+        display: none;
+    }
+
+    .hero-text-box h1 {
+        font-size: 32px;
+    }
+
+    .work-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top-links {
+        flex-direction: column;
+        gap: 30px;
+    }
+}

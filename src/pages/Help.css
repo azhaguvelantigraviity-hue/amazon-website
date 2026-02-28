@@ -1,0 +1,138 @@
+.help-page {
+    padding: 30px 0;
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.help-page__title {
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+.help-page__section h2 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.help-page__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.help-page__card {
+    display: flex;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: box-shadow 0.2s;
+}
+
+.help-page__card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.help-page__card-icon {
+    font-size: 36px;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.help-page__card-content h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 5px;
+}
+
+.help-page__card-content p {
+    font-size: 13px;
+    color: #555;
+    white-space: pre-line;
+    line-height: 1.4;
+}
+
+.help-page__search-section {
+    margin-bottom: 50px;
+}
+
+.help-page__search-section h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.help-page__search-hint {
+    font-weight: 400;
+    font-style: italic;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.help-page__search-bar {
+    position: relative;
+    max-width: 800px;
+}
+
+.help-page__search-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+.help-page__search-bar input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border: 1px solid #888;
+    border-radius: 4px;
+    outline: none;
+    font-size: 14px;
+}
+
+.help-page__search-bar input:focus {
+    border: 1px solid #e77600;
+    box-shadow: 0 0 3px 2px rgba(228, 121, 17, 0.5);
+}
+
+.help-page__footer-links {
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+}
+
+.help-page__footer-column h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.help-page__footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.help-page__footer-column li {
+    font-size: 13px;
+    color: #007185;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.help-page__footer-column li:hover {
+    color: #c45500;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .help-page__grid {
+        grid-template-columns: 1fr;
+    }
+}

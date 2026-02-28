@@ -1,0 +1,56 @@
+.signin-rec {
+    background-color: #fff;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 40px 0;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.signin-rec__content p {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.signin-rec__button {
+    display: inline-block;
+    background: linear-gradient(to bottom, #f7dfa1, #f0c14b);
+    border: 1px solid #a88734;
+    border-radius: 3px;
+    width: 230px;
+    padding: 6px 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: #111;
+    text-decoration: none;
+    margin-top: 5px;
+    cursor: pointer;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, .4) inset;
+}
+
+.signin-rec__button:hover {
+    background: linear-gradient(to bottom, #f5d78e, #eeb933);
+    border-color: #9c7d28;
+}
+
+.signin-rec__new-customer {
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    margin-top: 5px;
+    color: #000;
+}
+
+.signin-rec__new-customer a {
+    color: #0066c0;
+    text-decoration: none;
+}
+
+.signin-rec__new-customer a:hover {
+    color: #c45500;
+    text-decoration: underline;
+}

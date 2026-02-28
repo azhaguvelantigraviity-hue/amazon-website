@@ -1,0 +1,128 @@
+.affiliate {
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.affiliate__hero {
+    position: relative;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+    text-align: center;
+}
+
+.affiliate__hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    filter: brightness(0.5);
+}
+
+.affiliate__logo {
+    position: relative;
+    z-index: 2;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #febd69;
+}
+
+.affiliate__hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.affiliate__hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.affiliate__info {
+    padding: 60px 0;
+}
+
+.affiliate__section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.affiliate__intro {
+    max-width: 900px;
+    margin: 0 auto 60px;
+    text-align: center;
+    line-height: 1.8;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.affiliate__steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.affiliate__step {
+    text-align: center;
+}
+
+.affiliate__step-number {
+    width: 40px;
+    height: 40px;
+    background-color: #232f3e;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-weight: bold;
+}
+
+.affiliate__step h3 {
+    margin-bottom: 15px;
+}
+
+.affiliate__step p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.affiliate__faq h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+.affiliate__faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
+}
+
+.affiliate__faq-item h3 {
+    margin-bottom: 15px;
+    color: #232f3e;
+}
+
+.affiliate__faq-item p {
+    color: #555;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .affiliate__faq-grid {
+        grid-template-columns: 1fr;
+    }
+}

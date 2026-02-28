@@ -1,0 +1,524 @@
+.careers-page {
+    font-family: 'Amazon Ember', Arial, sans-serif;
+    background-color: #f6f6f6;
+    color: #000;
+}
+
+/* Local Navbar */
+.careers-nav {
+    background-color: #232f3e;
+    padding: 15px 0;
+    color: white;
+}
+
+.careers-nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.careers-logo {
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    letter-spacing: -0.5px;
+}
+
+.logo-bold {
+    font-weight: bold;
+}
+
+.my-career {
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Alert Banner */
+.careers-alert {
+    background-color: #fff9e6;
+    border-bottom: 1px solid #e0c879;
+    padding: 10px 0;
+    font-size: 12px;
+    color: #333;
+}
+
+.careers-alert a {
+    color: #007185;
+    text-decoration: none;
+}
+
+.careers-alert a:hover {
+    text-decoration: underline;
+    color: #c45500;
+}
+
+/* Search Section */
+.careers-search-section {
+    background-color: #232f3e;
+    padding: 40px 0;
+}
+
+.search-inputs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    flex: 2;
+    position: relative;
+}
+
+.location-group {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background: white;
+    padding-left: 15px;
+}
+
+.location-group i {
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-btn {
+    background-color: #f90;
+    border: none;
+    padding: 0 25px;
+    cursor: pointer;
+    color: #111;
+    font-size: 18px;
+}
+
+.search-btn:hover {
+    background-color: #f3a847;
+}
+
+/* AWS Banner */
+.aws-banner {
+    background-color: #6a0d45;
+    color: white;
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+}
+
+.aws-banner-content {
+    flex: 1;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+.aws-logo {
+    height: 40px;
+    margin-bottom: 20px;
+    filter: brightness(0) invert(1);
+}
+
+.aws-text h2 {
+    font-size: 28px;
+    margin: 0 0 10px 0;
+    line-height: 1.2;
+}
+
+.aws-text p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.view-open-roles {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.view-open-roles:hover {
+    background: white;
+    color: #6a0d45;
+}
+
+.aws-banner-image {
+    flex: 0.5;
+}
+
+.aws-banner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Opportunities Section */
+.opportunities-section {
+    display: flex;
+    gap: 20px;
+    margin: -10px auto 40px;
+    max-width: 1200px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.opportunity-card {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.opportunity-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.opportunity-card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.outline-btn {
+    background: transparent;
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    color: #333;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.outline-btn:hover {
+    background: #f3f3f3;
+}
+
+/* Innovate Section */
+.innovate-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.innovate-section h2 {
+    font-size: 32px;
+    font-weight: 300;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.innovate-section .highlight {
+    font-style: italic;
+    color: #c45500;
+}
+
+.innovate-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.innovate-card {
+    flex: 1;
+    background: white;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.innovate-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.innovate-content {
+    padding: 25px;
+}
+
+.innovate-content h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.innovate-content p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.discover-link {
+    color: #007185;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.discover-link:hover {
+    text-decoration: underline;
+}
+
+/* Profile Section */
+.profile-section {
+    background-color: #eceff1;
+    padding: 60px 0;
+}
+
+.profile-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 0 20px;
+}
+
+.profile-image img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-content {
+    flex: 1;
+}
+
+.profile-content h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.profile-role {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.profile-quote {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Impact Section */
+.impact-section {
+    background-color: #005a76;
+    color: white;
+    padding: 60px 0;
+    text-align: left;
+}
+
+.impact-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.impact-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.impact-section p {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-bottom: 30px;
+}
+
+.outline-btn-white {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 12px 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.outline-btn-white:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Careers Footer */
+.careers-footer {
+    background-color: #232f3e;
+    color: white;
+    padding: 40px 0 20px;
+    font-size: 14px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #3a4553;
+    padding-bottom: 20px;
+}
+
+.social-links,
+.app-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links span,
+.app-links span {
+    color: #f90;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.social-icon {
+    width: 32px;
+    height: 32px;
+    background: #005a76;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 2px;
+}
+
+.social-icon.linkedin {
+    background: #0077b5;
+}
+
+.social-icon.instagram {
+    background: #e1306c;
+}
+
+.social-icon.twitter {
+    background: #1da1f2;
+}
+
+.store-badge {
+    height: 30px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #3a4553;
+    padding-bottom: 40px;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-col h4 {
+    color: #f90;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.footer-col a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.lang-col {
+    align-items: flex-end;
+}
+
+.lang-btn {
+    background: transparent;
+    border: 1px solid #777;
+    color: white;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-size: 12px;
+    color: #999;
+}
+
+.eeo {
+    max-width: 500px;
+}
+
+.footer-legal a {
+    color: #999;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.footer-legal a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .search-inputs {
+        flex-direction: column;
+    }
+
+    .opportunities-section {
+        flex-direction: column;
+    }
+
+    .innovate-grid {
+        flex-direction: column;
+    }
+
+    .profile-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .aws-banner {
+        flex-direction: column;
+    }
+}
